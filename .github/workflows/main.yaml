@@ -9,7 +9,7 @@ jobs:
         uses: actions/setup-java@v5
         with:
           java-version: "11"
-          distribution: temurin
+          distribution: temuringit
 
       - name: Construir con Maven
         run: mvn clean package -DskipTests
